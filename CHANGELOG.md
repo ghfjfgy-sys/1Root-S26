@@ -1,5 +1,22 @@
 # Changelog
 
+## v2.1 - 2026-12-18
+
+### New profiles
+- **SM-S947B (Galaxy S26+) / S947BXXU7ZZLF** (`6.12.69-android16-6-pef2bbf9-abogkiS947BXXU7ZZLF-4k`, Android 17 / One UI 9.5 Beta 3 Hotfix, PWND/PWND badge) — **98260 + 99491** (unverified).
+- **SM-S926B (Galaxy S24+) / S926BXXSJEZK1** (`6.1.162-android14-11`, Android 17 / One UI 9.0) — **98260 + 99491** profiles (unverified in this build).
+
+### Marked verified (real-device OneSU LKM / root evidence provided)
+- **98260**: `S942USQU7ZZLF`, `S947USQU7ZZLF`, `S948BXXU7ZZLF`, `S948NKSU7ZZLF` (all ZZLF), `S942BXXS7BZL3` (BZL3).
+- **99491**: `S948BXXS7BZL3` (already `tested=1`).
+- These builds now show the verified badge in the picker and auto-detect.
+
+### Notes
+- Version bumped to **2.1** (versionCode 37). APK: `1Root-v2.1.apk`.
+- Log copy/export stays plain text (encryption removed in v2.0).
+- OneSU is required for root management: https://github.com/jonrazta89/OneSU/releases
+- Profile support is per exact `uname -r` / build; root is not persistent across reboot.
+
 ## v2.0 (1Root) - 2026-12-18
 
 ### Highlights

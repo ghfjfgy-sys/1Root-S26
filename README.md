@@ -83,9 +83,11 @@ sh app/build_apk.sh
 
 ## Credits
 
-- Original CVE-2026-98260 research/PoC base: [woshigenm/CVE-2026-98260](https://github.com/woshigenm/CVE-2026-98260)
-- KernelSU ecosystem/projects referenced by this project (see `THIRD_PARTY_NOTICES.md`)
-- 1Root project contributors and testers
+- [woshigenm](https://github.com/woshigenm) — CVE-2026-98260 / CVE-2026-99491 original PoC
+- [gsmchen](https://github.com/gsmchen) — CVE-2026-99491 Samsung S25 (SM-S936U) PoC
+- [jonrazta89](https://github.com/jonrazta89) — OneSU, S26U port, and app integration
+
+Thank you @fahadalijaved @wr3cckl3ss @Vikramaditya015
 
 ## License
 

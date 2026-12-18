@@ -1,0 +1,32 @@
+name: S25 Ultra read-only compatibility audit
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, s25-ultra-readonly-audit]
+    paths:
+      - "scripts/audit-s25ultra.sh"
+      - ".github/workflows/s25-ultra-audit.yml"
+      - "app/assets/99491-profiles/S938BXXSEDZL1.profile"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate read-only audit script
+        run: bash -n scripts/audit-s25ultra.sh
+
+      - name: Confirm exact S25 Ultra profile file is present
+        run: test -s app/assets/99491-profiles/S938BXXSEDZL1.profile
+
+      - name: Report scope
+        run: |
+          echo "S25 Ultra SM-S938B firmware profile file exists."
+          echo "This CI job validates repository metadata only."
+          echo "It does not execute kernel code, modify a device, or certify root compatibility."

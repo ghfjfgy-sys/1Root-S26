@@ -8,12 +8,10 @@ SHA256: `570eadf6ad8aa38125522256935793a333aa03e6011e23bdbee78784cf7991f0`
 ## What's new in v2.1
 
 ### New profiles
-- **SM-S947B / Galaxy S26+ — S947BXXU7ZZLF** (`6.12.69-android16-6-pef2bbf9-abogkiS947BXXU7ZZLF-4k`, Android 17 / One UI 9.5 Beta 3 Hotfix, PWND): **98260 + 99491**, both static/unverified.
-  - 98260 derived from the exact AP boot image with `tools/port/port.py` (16/16 checks, ko-syms 251/0).
-  - 99491 reuses the same-family S947BXXU7ZZLC layout (all 251 symbols matched, 0 missing / 0 mismatches).
-- **SM-S926B / Galaxy S24+ Exynos — S926BXXSJEZK1** (`6.1.162-android14-11`, Android 17 / One UI 9.0): **98260** static/unverified + **99491** with the rebuilt 6.1 far-jump module (verified upstream via PR #21).
+- **SM-S947B / Galaxy S26+ — S947BXXU7ZZLF** (`6.12.69-android16-6-pef2bbf9-abogkiS947BXXU7ZZLF-4k`, Android 17 / One UI 9.5 Beta 3 Hotfix, PWND): **98260 + 99491** (unverified).
+- **SM-S926B / Galaxy S24+ Exynos — S926BXXSJEZK1** (`6.1.162-android14-11`, Android 17 / One UI 9.0): **98260 + 99491** (unverified).
 
-### Marked verified (real-device OneSU LKM / root evidence provided)
+### Verified profiles
 - **98260**: `S942USQU7ZZLF`, `S947USQU7ZZLF`, `S948BXXU7ZZLF`, `S948NKSU7ZZLF` (ZZLF), `S942BXXS7BZL3` (BZL3).
 - **99491**: `S948BXXS7BZL3`, `S926BXXSJEZK1`.
 - These builds now show the verified badge in the picker and auto-detect.
@@ -22,7 +20,7 @@ SHA256: `570eadf6ad8aa38125522256935793a333aa03e6011e23bdbee78784cf7991f0`
 - Log copy/export remains **plain text** (encryption removed in v2.0).
 - App version bumped to **2.1** (versionCode 37).
 
-> Status note: "Unverified" means no confirmed on-device root success evidence was captured for that exact profile in this repo. Verified status is only applied where real-device evidence exists (or an upstream merged port explicitly marks it).
+> Status note: "Unverified" means no confirmed on-device success evidence was captured for that exact build. Verified status is only shown where real-device evidence exists.
 
 ## Important warnings
 - Use **at your own risk**. Exploits can panic/crash/bootloop or damage data/devices.

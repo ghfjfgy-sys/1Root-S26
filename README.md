@@ -62,7 +62,7 @@ The app includes bundled profiles for Samsung devices/builds (phones and tablets
 - Galaxy Z Fold (SM-F971B / SM-F976B)
 
 ### Important profile notes
-- **SM-S9110 (5.15.197, S23)**: 99491 profile only (experimental/unverified). 98260 not ported.
+- **SM-S9110 (5.15.197, S23)**: 99491 profile only (experimental/unverified).
 - **SM-F976B (F976BXXS5AZL5)**: 99491 reported working; 98260 reported to panic on this build (do not assume 98260 is safe there).
 - Many profiles are marked **unverified** in-app. Verified means confirmed by real device evidence.
 
